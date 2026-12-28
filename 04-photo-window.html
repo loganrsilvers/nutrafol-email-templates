@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>Your second photo window is open</title>
+<!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml>
+<style>table{border-collapse:collapse}td,p,a,h1,h2,h3{font-family:Arial,sans-serif!important}h1,h2,.serif{font-family:Georgia,serif!important}</style><![endif]-->
+<!-- Style block 1: layout. Kept apart from dark mode because Gmail drops a whole block when it meets CSS it can't parse. -->
+<style>
+body{margin:0;padding:0;width:100%!important;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
+img{border:0;display:block;line-height:100%;outline:none;text-decoration:none}
+table{border-spacing:0;mso-table-lspace:0;mso-table-rspace:0}
+a{text-decoration:underline}
+sup{line-height:0}
+@media only screen and (max-width:620px){
+.wrap{width:100%!important}
+.px{padding-left:24px!important;padding-right:24px!important}
+.stack{display:block!important;width:100%!important;box-sizing:border-box!important;padding-left:0!important;padding-right:0!important}
+.stack-gap{padding-top:20px!important}
+.stack-a{padding-bottom:4px!important}
+.stack-b{border-top:0!important;padding-top:0!important}
+.h1{font-size:38px!important;line-height:42px!important}
+.big{font-size:68px!important;line-height:70px!important}
+.full{width:100%!important}
+.full a{display:block!important}
+.hide{display:none!important}
+}
+</style>
+<!-- Style block 2: dark mode. Apple Mail and iOS Mail read the media query; Outlook.com and its apps read the data-ogs* selectors. -->
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+@media (prefers-color-scheme:dark){
+.d-page{background-color:#041C1B!important}
+.d-card{background-color:#0B2927!important}
+.d-mist{background-color:#133836!important}
+.d-tx{color:#F5F8F8!important}
+.d-mu{color:#B5C6C3!important}
+.d-ln{color:#6FD3C9!important}
+.d-bd{border-color:#2C504D!important}
+.d-off{background-color:#2C504D!important}
+}
+[data-ogsb] .d-page{background-color:#041C1B!important}
+[data-ogsb] .d-card{background-color:#0B2927!important}
+[data-ogsb] .d-mist{background-color:#133836!important}
+[data-ogsb] .d-off{background-color:#2C504D!important}
+[data-ogsc] .d-tx{color:#F5F8F8!important}
+[data-ogsc] .d-mu{color:#B5C6C3!important}
+[data-ogsc] .d-ln{color:#6FD3C9!important}
+</style>
+</head>
+<body class="d-page" style="margin:0;padding:0;background-color:#ECF1F5">
+<div style="display:none;max-height:0;max-width:0;overflow:hidden;opacity:0;mso-hide:all;font-size:1px;line-height:1px;color:#ECF1F5">{% if person|lookup:'ngf_photos_submitted'|default:0 >= 2 %}Photos received. Here is what comes next.{% else %}{% if person|lookup:'ngf_photo2_closes_on' %}Open until {{ person|lookup:'ngf_photo2_closes_on'|format_date_string|date:'F j' }}. {% endif %}Five views, good light, a few minutes.{% endif %}&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" class="d-page" style="background-color:#ECF1F5"><tr><td align="center" style="padding:24px 0">
+<!--[if mso]><table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" class="wrap d-card" width="600" cellpadding="0" cellspacing="0" align="center" style="width:100%;max-width:600px;background-color:#FFFFFF">
+
+<!-- MODULE header (universal) : live-text name; swap in the approved logo export, see figma/handoff.md -->
+<tr><td class="px d-card d-bd" style="padding:22px 40px;background-color:#FFFFFF;border-bottom:1px solid #D5DEDD">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td align="left"><a href="https://nutrafol.com/?utm_content=photo_window_header_name" class="d-tx serif" style="font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-size:24px;line-height:28px;color:#041C1B;text-decoration:none">Nutrafol</a></td>
+<td align="right"><a href="https://nutrafol.com/customer/account/login/?utm_content=photo_window_header_account" class="d-ln" style="font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#007A73">My account</a></td>
+</tr></table></td></tr>
+
+<tr><td class="px" bgcolor="#041C1B" style="padding:52px 40px 40px;background-color:#041C1B">
+<h1 class="h1" style="margin:0 0 16px;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-weight:normal;font-size:52px;line-height:56px;letter-spacing:-1px;color:#FFFFFF">{% if person|lookup:'ngf_photos_submitted'|default:0 >= 2 %}Halfway, and right on track.{% else %}You&rsquo;re past halfway. Take a look.{% endif %}</h1>
+<p style="margin:0 0 32px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#B5C6C3">{% if person|lookup:'ngf_photos_submitted'|default:0 >= 2 %}Hi {{ first_name|default:'there' }}, we have your second set of photos. Keep going with your daily capsules.{% else %}Hi {{ first_name|default:'there' }}, your second photo window is open until {% if person|lookup:'ngf_photo2_closes_on' %}<strong style="color:#FFFFFF">{{ person|lookup:'ngf_photo2_closes_on'|format_date_string|date:'F j' }}</strong>{% else %}Day 127{% endif %}. Same light, same angles as your first set.{% endif %}</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td width="16%" valign="top" style="width:16.6%;padding-right:4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{% if person|lookup:'ngf_routine_month'|default:0 >= 1 %}<td height="28" bgcolor="#FFC942" style="height:28px;background-color:#FFC942;font-size:0;line-height:0">&nbsp;</td>{% else %}<td height="28" bgcolor="#2C504D" style="height:28px;background-color:#2C504D;font-size:0;line-height:0">&nbsp;</td>{% endif %}</tr></table><p style="margin:8px 0 0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:18px;color:#B5C6C3">1</p></td><td width="16%" valign="top" style="width:16.6%;padding-right:4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{% if person|lookup:'ngf_routine_month'|default:0 >= 2 %}<td height="28" bgcolor="#FFC942" style="height:28px;background-color:#FFC942;font-size:0;line-height:0">&nbsp;</td>{% else %}<td height="28" bgcolor="#2C504D" style="height:28px;background-color:#2C504D;font-size:0;line-height:0">&nbsp;</td>{% endif %}</tr></table><p style="margin:8px 0 0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:18px;color:#B5C6C3">2</p></td><td width="16%" valign="top" style="width:16.6%;padding-right:4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{% if person|lookup:'ngf_routine_month'|default:0 >= 3 %}<td height="28" bgcolor="#FFC942" style="height:28px;background-color:#FFC942;font-size:0;line-height:0">&nbsp;</td>{% else %}<td height="28" bgcolor="#2C504D" style="height:28px;background-color:#2C504D;font-size:0;line-height:0">&nbsp;</td>{% endif %}</tr></table><p style="margin:8px 0 0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:18px;color:#B5C6C3">3</p></td><td width="16%" valign="top" style="width:16.6%;padding-right:4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{% if person|lookup:'ngf_routine_month'|default:0 >= 4 %}<td height="28" bgcolor="#FFC942" style="height:28px;background-color:#FFC942;font-size:0;line-height:0">&nbsp;</td>{% else %}<td height="28" bgcolor="#2C504D" style="height:28px;background-color:#2C504D;font-size:0;line-height:0">&nbsp;</td>{% endif %}</tr></table><p style="margin:8px 0 0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:18px;color:#B5C6C3">4</p></td><td width="16%" valign="top" style="width:16.6%;padding-right:4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{% if person|lookup:'ngf_routine_month'|default:0 >= 5 %}<td height="28" bgcolor="#FFC942" style="height:28px;background-color:#FFC942;font-size:0;line-height:0">&nbsp;</td>{% else %}<td height="28" bgcolor="#2C504D" style="height:28px;background-color:#2C504D;font-size:0;line-height:0">&nbsp;</td>{% endif %}</tr></table><p style="margin:8px 0 0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:18px;color:#B5C6C3">5</p></td><td width="16%" valign="top" style="width:16.6%;padding-right:4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>{% if person|lookup:'ngf_routine_month'|default:0 >= 6 %}<td height="28" bgcolor="#FFC942" style="height:28px;background-color:#FFC942;font-size:0;line-height:0">&nbsp;</td>{% else %}<td height="28" bgcolor="#2C504D" style="height:28px;background-color:#2C504D;font-size:0;line-height:0">&nbsp;</td>{% endif %}</tr></table><p style="margin:8px 0 0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:18px;color:#B5C6C3">6</p></td>
+</tr></table>
+{% if person|lookup:'ngf_routine_month' %}<p style="margin:10px 0 0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#B5C6C3">Month {{ person|lookup:'ngf_routine_month'|floatformat:0 }} of six</p>{% endif %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td style="padding-top:28px">
+{% if person|lookup:'ngf_photos_submitted'|default:0 >= 2 %}
+<table role="presentation" class="full" cellpadding="0" cellspacing="0" align="left"><tr><td align="center" bgcolor="#FFC942" style="border-radius:4px;background-color:#FFC942"><a href="https://nutrafol.com/customer/account/login/?utm_content=photo_window_hero_done" style="display:inline-block;padding:15px 28px;mso-padding-alt:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:20px;font-weight:bold;color:#041C1B;text-decoration:none;border-radius:4px"><!--[if mso]><i style="letter-spacing:28px;mso-font-width:-100%;mso-text-raise:22pt">&nbsp;</i><![endif]--><span style="mso-text-raise:11pt">See my account</span><!--[if mso]><i style="letter-spacing:28px;mso-font-width:-100%">&nbsp;</i><![endif]--></a></td></tr></table>
+{% else %}
+<table role="presentation" class="full" cellpadding="0" cellspacing="0" align="left"><tr><td align="center" bgcolor="#FFC942" style="border-radius:4px;background-color:#FFC942"><a href="https://nutrafol.com/customer/account/login/?utm_content=photo_window_hero_photos" style="display:inline-block;padding:15px 28px;mso-padding-alt:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:20px;font-weight:bold;color:#041C1B;text-decoration:none;border-radius:4px"><!--[if mso]><i style="letter-spacing:28px;mso-font-width:-100%;mso-text-raise:22pt">&nbsp;</i><![endif]--><span style="mso-text-raise:11pt">Add my photos</span><!--[if mso]><i style="letter-spacing:28px;mso-font-width:-100%">&nbsp;</i><![endif]--></a></td></tr></table>
+{% endif %}
+</td></tr></table>
+</td></tr>
+<tr><td class="px" style="padding:44px 40px">
+<h2 class="d-tx" style="margin:0 0 20px;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-weight:normal;font-size:30px;line-height:36px;color:#041C1B">Where your guarantee stands<sup style="font-size:15px;line-height:0">&#8734;</sup></h2>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+{# Flat numeric properties from data/snowflake_profile_view.sql. No data yet: show the generic line instead of zeros. #}
+{% if person|lookup:'ngf_bottles_purchased' %}
+<tr><td class="d-bd d-tx" style="padding:16px 12px 16px 0;border-top:1px solid #D5DEDD;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B"><strong>Bottles by subscription</strong><br><span class="d-mu" style="font-size:14px;line-height:20px;color:#4F605F">Six needed within 180 days</span></td>
+<td class="d-bd d-ln" align="right" valign="top" style="padding:16px 0;border-top:1px solid #D5DEDD;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-size:24px;line-height:28px;color:#007A73;white-space:nowrap">{% if person|lookup:'ngf_bottles_purchased'|default:0 >= 6 %}Done{% else %}{{ person|lookup:'ngf_bottles_purchased'|default:0 }} of 6{% endif %}</td></tr>
+
+<tr><td class="d-bd d-tx" style="padding:16px 12px 16px 0;border-top:1px solid #D5DEDD;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B"><strong>Photo submissions</strong><br><span class="d-mu" style="font-size:14px;line-height:20px;color:#4F605F">Three windows, all five views each time</span></td>
+<td class="d-bd d-ln" align="right" valign="top" style="padding:16px 0;border-top:1px solid #D5DEDD;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-size:24px;line-height:28px;color:#007A73;white-space:nowrap">{% if person|lookup:'ngf_photos_submitted'|default:0 >= 3 %}Done{% else %}{{ person|lookup:'ngf_photos_submitted'|default:0 }} of 3{% endif %}</td></tr>
+
+<tr><td class="d-bd d-tx" style="padding:16px 12px 16px 0;border-top:1px solid #D5DEDD;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B"><strong>App check-ins</strong><br><span class="d-mu" style="font-size:14px;line-height:20px;color:#4F605F">At least three before Day 180</span></td>
+<td class="d-bd d-ln" align="right" valign="top" style="padding:16px 0;border-top:1px solid #D5DEDD;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-size:24px;line-height:28px;color:#007A73;white-space:nowrap">{% if person|lookup:'ngf_checkins_completed'|default:0 >= 3 %}Done{% else %}{{ person|lookup:'ngf_checkins_completed'|default:0 }} of 3{% endif %}</td></tr>
+
+{% else %}
+<tr><td class="d-tx" style="padding:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B">Your bottles, check-ins and photos are all tracked in the myNutrafol app. Open it to see what&rsquo;s left.</td></tr>
+{% endif %}
+</table></td></tr>
+<tr><td class="px d-mist" style="padding:32px 40px;background-color:#F5F8F8">
+<h2 class="d-tx" style="margin:0 0 10px;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-weight:normal;font-size:24px;line-height:30px;color:#041C1B">Not seeing change yet?</h2>
+<p class="d-tx" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B">Your subscription includes coaching with a naturopathic doctor. Bring your questions about stress, sleep, diet, or missed days.</p>
+<a href="https://nutrafol.com/our/brand/support/contact-us/?utm_content=photo_window_coaching_link" class="d-ln" style="font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;font-weight:bold;color:#007A73">Contact our team</a>
+</td></tr>
+<!-- MODULE support (universal) -->
+<tr><td class="px d-mist" style="padding:28px 40px;background-color:#F5F8F8">
+<p class="d-tx" style="margin:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:26px;color:#041C1B"><strong>Questions?</strong> Text or call <a href="tel:+18884543320" class="d-ln" style="color:#007A73">(888) 454-3320</a>, or email <a href="mailto:support@nutrafol.com" class="d-ln" style="color:#007A73">support@nutrafol.com</a>.</p>
+</td></tr>
+
+<!-- MODULE footer : stays inline in every build, because the unsubscribe tag must be in the imported HTML -->
+<tr><td class="px d-page" style="padding:32px 40px 40px;background-color:#ECF1F5">
+<p class="d-mu" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#4F605F">&#8734; Dates include the seven-day shipping buffer. Your subscription must stay active through the claim window (Days 180&ndash;210). See the full Real Growth Guarantee terms: <a href='https://nutrafol.com/hair/brand/support/legal/real-growth-guarantee/?utm_content=photo_window_footnote_terms' style='color:#4F605F' class='d-mu'>nutrafol.com guarantee terms</a>.</p>
+<p class="d-mu" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#4F605F">Not for anyone under 18. If you are pregnant, nursing, taking medication (especially blood thinners) or have a medical condition, talk to your doctor before starting any supplement.</p>
+<p class="d-mu" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#4F605F">These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+<p class="d-mu" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#4F605F">&copy; {% current_year %} {{ organization.name }}<br>{{ organization.full_address }}</p>
+<p class="d-mu" style="margin:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:24px;color:#4F605F"><a href="{% unsubscribe_link %}" class="d-ln" style="color:#065954">Unsubscribe</a> &nbsp;|&nbsp; <a href="{% manage_preferences_link %}" class="d-ln" style="color:#065954">Email preferences</a> &nbsp;|&nbsp; <a href="{% web_view_link %}" class="d-ln" style="color:#065954">View in browser</a> &nbsp;|&nbsp; <a href="https://nutrafol.com/our/brand/support/privacy-policy/?utm_content=photo_window_footer_privacy" class="d-ln" style="color:#065954">Privacy</a> &nbsp;|&nbsp; <a href="https://nutrafol.com/consumer-health-data-privacy-policy/?utm_content=photo_window_footer_health_privacy" class="d-ln" style="color:#065954">Consumer health data privacy</a></p>
+</td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table>
+</body></html>
+

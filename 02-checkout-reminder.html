@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>You left something growing</title>
+<!--[if mso]><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml>
+<style>table{border-collapse:collapse}td,p,a,h1,h2,h3{font-family:Arial,sans-serif!important}h1,h2,.serif{font-family:Georgia,serif!important}</style><![endif]-->
+<!-- Style block 1: layout. Kept apart from dark mode because Gmail drops a whole block when it meets CSS it can't parse. -->
+<style>
+body{margin:0;padding:0;width:100%!important;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
+img{border:0;display:block;line-height:100%;outline:none;text-decoration:none}
+table{border-spacing:0;mso-table-lspace:0;mso-table-rspace:0}
+a{text-decoration:underline}
+sup{line-height:0}
+@media only screen and (max-width:620px){
+.wrap{width:100%!important}
+.px{padding-left:24px!important;padding-right:24px!important}
+.stack{display:block!important;width:100%!important;box-sizing:border-box!important;padding-left:0!important;padding-right:0!important}
+.stack-gap{padding-top:20px!important}
+.stack-a{padding-bottom:4px!important}
+.stack-b{border-top:0!important;padding-top:0!important}
+.h1{font-size:38px!important;line-height:42px!important}
+.big{font-size:68px!important;line-height:70px!important}
+.full{width:100%!important}
+.full a{display:block!important}
+.hide{display:none!important}
+}
+</style>
+<!-- Style block 2: dark mode. Apple Mail and iOS Mail read the media query; Outlook.com and its apps read the data-ogs* selectors. -->
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+@media (prefers-color-scheme:dark){
+.d-page{background-color:#041C1B!important}
+.d-card{background-color:#0B2927!important}
+.d-mist{background-color:#133836!important}
+.d-tx{color:#F5F8F8!important}
+.d-mu{color:#B5C6C3!important}
+.d-ln{color:#6FD3C9!important}
+.d-bd{border-color:#2C504D!important}
+.d-off{background-color:#2C504D!important}
+}
+[data-ogsb] .d-page{background-color:#041C1B!important}
+[data-ogsb] .d-card{background-color:#0B2927!important}
+[data-ogsb] .d-mist{background-color:#133836!important}
+[data-ogsb] .d-off{background-color:#2C504D!important}
+[data-ogsc] .d-tx{color:#F5F8F8!important}
+[data-ogsc] .d-mu{color:#B5C6C3!important}
+[data-ogsc] .d-ln{color:#6FD3C9!important}
+</style>
+</head>
+<body class="d-page" style="margin:0;padding:0;background-color:#ECF1F5">
+<div style="display:none;max-height:0;max-width:0;overflow:hidden;opacity:0;mso-hide:all;font-size:1px;line-height:1px;color:#ECF1F5">{{ event.Items.0.ProductName|default:'Your formula' }} is saved. Pick up where you left off.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" class="d-page" style="background-color:#ECF1F5"><tr><td align="center" style="padding:24px 0">
+<!--[if mso]><table role="presentation" width="600" align="center" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+<table role="presentation" class="wrap d-card" width="600" cellpadding="0" cellspacing="0" align="center" style="width:100%;max-width:600px;background-color:#FFFFFF">
+
+<!-- MODULE header (universal) : live-text name; swap in the approved logo export, see figma/handoff.md -->
+<tr><td class="px d-card d-bd" style="padding:22px 40px;background-color:#FFFFFF;border-bottom:1px solid #D5DEDD">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+<td align="left"><a href="https://nutrafol.com/?utm_content=checkout_reminder_header_name" class="d-tx serif" style="font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-size:24px;line-height:28px;color:#041C1B;text-decoration:none">Nutrafol</a></td>
+<td align="right"><a href="https://nutrafol.com/customer/account/login/?utm_content=checkout_reminder_header_account" class="d-ln" style="font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#007A73">My account</a></td>
+</tr></table></td></tr>
+
+<tr><td class="px" style="padding:44px 40px 24px">
+<h1 class="h1 d-tx" style="margin:0 0 14px;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-weight:normal;font-size:46px;line-height:50px;color:#041C1B">Your cart is right where you left it.</h1>
+<p class="d-tx" style="margin:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B">Hi {{ first_name|default:'there' }}, {% if event.Items|length > 1 %}your {{ event.Items|length }} items are saved{% else %}your {{ event.Items.0.ProductName|default:'formula' }} is saved{% endif %} and ready to check out.</p>
+</td></tr>
+<tr><td class="px" style="padding:0 40px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+{# Names, images and prices come from the event, not a catalog lookup: a catalog miss would skip the whole send. #}
+{% for item in event.Items %}
+<tr>
+<td class="d-bd" width="112" valign="top" style="width:112px;padding:18px 0;border-top:1px solid #D5DEDD">{% if item.ImageURL %}<img src="{{ item.ImageURL }}" width="96" alt="{{ item.ProductName|default:'Nutrafol' }}" style="width:96px;height:auto;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:16px;color:#041C1B">{% endif %}</td>
+<td class="d-bd" valign="top" style="padding:20px 12px 18px 0;border-top:1px solid #D5DEDD">
+<p class="d-tx" style="margin:0 0 4px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-weight:bold;font-size:16px;line-height:22px;color:#041C1B">{{ item.ProductName|default:'Nutrafol' }}</p>
+<p class="d-mu" style="margin:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:14px;line-height:20px;color:#4F605F">{% if item.IsSubscription %}{{ item.Cadence|default:'Subscription' }}{% else %}One-time purchase{% endif %}{% if item.Quantity > 1 %}<br>Quantity {{ item.Quantity }}{% endif %}</p>
+</td>
+<td class="d-bd d-tx" align="right" valign="top" style="padding:20px 0 18px;border-top:1px solid #D5DEDD;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:22px;color:#041C1B">${{ item.RowTotal|floatformat:2 }}</td>
+</tr>
+{% endfor %}
+<tr><td class="d-bd d-tx" colspan="2" style="padding:18px 0;border-top:2px solid #041C1B;font-family:Dinamo,Helvetica,Arial,sans-serif;font-weight:bold;font-size:16px;line-height:22px;color:#041C1B">Subtotal</td><td class="d-bd d-tx" align="right" style="padding:18px 0;border-top:2px solid #041C1B;font-family:Dinamo,Helvetica,Arial,sans-serif;font-weight:bold;font-size:16px;line-height:22px;color:#041C1B">${{ event.Subtotal|floatformat:2 }}</td></tr>
+</table></td></tr>
+<tr><td class="px" style="padding:12px 40px 40px">
+{# Checkout URLs often already carry a query string, so pick ? or & #}
+<table role="presentation" class="full" cellpadding="0" cellspacing="0" align="left"><tr><td align="center" bgcolor="#007A73" style="border-radius:4px;background-color:#007A73"><a href="{% if event.CheckoutURL %}{{ event.CheckoutURL }}{% if '?' in event.CheckoutURL %}&amp;{% else %}?{% endif %}utm_content=checkout_reminder_cart_cta{% else %}https://nutrafol.com/?utm_content=checkout_reminder_cart_cta{% endif %}" style="display:inline-block;padding:15px 28px;mso-padding-alt:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:20px;font-weight:bold;color:#FFFFFF;text-decoration:none;border-radius:4px"><!--[if mso]><i style="letter-spacing:28px;mso-font-width:-100%;mso-text-raise:22pt">&nbsp;</i><![endif]--><span style="mso-text-raise:11pt">Finish checking out</span><!--[if mso]><i style="letter-spacing:28px;mso-font-width:-100%">&nbsp;</i><![endif]--></a></td></tr></table>
+</td></tr>
+{% if not event.HasSubscription %}
+<tr><td class="px" bgcolor="#FFC942" style="padding:26px 40px;background-color:#FFC942">
+<p style="margin:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B"><strong>You chose a one-time purchase.</strong> Subscribing monthly saves 10%, ships free, and is required for the money-back guarantee.<sup>&#8734;</sup> You can pause or cancel anytime.</p>
+</td></tr>
+{% endif %}
+<tr><td class="px" style="padding:44px 40px">
+<h2 class="d-tx" style="margin:0 0 20px;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-weight:normal;font-size:30px;line-height:36px;color:#041C1B">Good questions to ask first</h2>
+<p class="d-tx" style="margin:0 0 18px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B"><strong>When will I see a difference?</strong><br>We recommend three to six months of daily use. Hair grows slowly, so consistency matters more than anything.</p>
+<p class="d-tx" style="margin:0 0 18px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B"><strong>What does the routine involve?</strong><br>Four capsules once a day, with a meal.</p>
+<p class="d-tx" style="margin:0 0 18px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#041C1B"><strong>What is the evidence?</strong><br>26 clinical studies, including randomized, placebo-controlled trials.</p>
+<a href="https://nutrafol.com/hair/brand/learn/science/clinical-studies/?utm_content=checkout_reminder_faq_science" class="d-ln" style="font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;font-weight:bold;color:#007A73">See the clinical studies</a>
+</td></tr>
+{% if event.HasSubscription %}
+<!-- MODULE guarantee (universal) -->
+<tr><td class="px" bgcolor="#041C1B" style="padding:36px 40px;background-color:#041C1B">
+<h2 style="margin:0 0 10px;font-family:'Grilli Book',Georgia,'Times New Roman',serif;font-weight:normal;font-size:30px;line-height:36px;color:#FFFFFF">Results in 6 months or your money back.<sup style="font-size:16px;line-height:0">&#8734;</sup></h2>
+<p style="margin:0 0 18px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;color:#B5C6C3">For first-time subscribers who buy six bottles on nutrafol.com within 180 days and check in through the myNutrafol app.</p>
+<a href="https://nutrafol.com/hair/brand/support/legal/real-growth-guarantee/?utm_content=checkout_reminder_guarantee_terms" style="font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:24px;font-weight:bold;color:#FFC942">Read the guarantee terms</a>
+</td></tr>
+
+{% endif %}
+<!-- MODULE support (universal) -->
+<tr><td class="px d-mist" style="padding:28px 40px;background-color:#F5F8F8">
+<p class="d-tx" style="margin:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:16px;line-height:26px;color:#041C1B"><strong>Questions?</strong> Text or call <a href="tel:+18884543320" class="d-ln" style="color:#007A73">(888) 454-3320</a>, or email <a href="mailto:support@nutrafol.com" class="d-ln" style="color:#007A73">support@nutrafol.com</a>.</p>
+</td></tr>
+
+<!-- MODULE footer : stays inline in every build, because the unsubscribe tag must be in the imported HTML -->
+<tr><td class="px d-page" style="padding:32px 40px 40px;background-color:#ECF1F5">
+<p class="d-mu" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#4F605F">&#8734; Eligibility requirements apply. See the full Real Growth Guarantee terms.<br>Prices are from your saved cart and may change before you check out.</p>
+<p class="d-mu" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#4F605F">Not for anyone under 18. If you are pregnant, nursing, taking medication (especially blood thinners) or have a medical condition, talk to your doctor before starting any supplement.</p>
+<p class="d-mu" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#4F605F">These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease.</p>
+<p class="d-mu" style="margin:0 0 14px;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#4F605F">&copy; {% current_year %} {{ organization.name }}<br>{{ organization.full_address }}</p>
+<p class="d-mu" style="margin:0;font-family:Dinamo,Helvetica,Arial,sans-serif;font-size:13px;line-height:24px;color:#4F605F"><a href="{% unsubscribe_link %}" class="d-ln" style="color:#065954">Unsubscribe</a> &nbsp;|&nbsp; <a href="{% manage_preferences_link %}" class="d-ln" style="color:#065954">Email preferences</a> &nbsp;|&nbsp; <a href="{% web_view_link %}" class="d-ln" style="color:#065954">View in browser</a> &nbsp;|&nbsp; <a href="https://nutrafol.com/our/brand/support/privacy-policy/?utm_content=checkout_reminder_footer_privacy" class="d-ln" style="color:#065954">Privacy</a> &nbsp;|&nbsp; <a href="https://nutrafol.com/consumer-health-data-privacy-policy/?utm_content=checkout_reminder_footer_health_privacy" class="d-ln" style="color:#065954">Consumer health data privacy</a></p>
+</td></tr>
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table>
+</body></html>
+
